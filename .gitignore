@@ -1,0 +1,12 @@
+venv_clean/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+backend/__pycache__/
+backend/data/*.pkl
+backend/data/*.pickle
+.pytest_cache/
+.mypy_cache/
